@@ -15,9 +15,9 @@
 
 <div class="particles"></div>
 <div class="sidebar-overlay" id="sidebarOverlay"></div>
-<div class="announcement-banner">
+<!-- <div class="announcement-banner">
     <i class="bi bi-exclamation-triangle-fill"></i> <strong>LATEST:</strong> School Year 2024-2025 Enrollment is now open. Visit your nearest school or check our forms section for requirements.
-</div>
+</div> -->
 
 <section id="home" class="hero-section">
     <div class="hero-shapes">
