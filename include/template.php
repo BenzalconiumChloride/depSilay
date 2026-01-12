@@ -13,7 +13,8 @@ $self = WEB_ROOT . 'index.php';
 
 <head>
     <meta charset="utf-8">
-    <title><?php echo $pageTitle ?? 'DepEd Silay'; ?></title>
+    <link rel="icon" href="<?php echo WEB_ROOT; ?>assets/images/favicon.png" type="image/png" />
+    <title>DepEd Silay</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 

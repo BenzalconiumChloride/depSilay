@@ -78,7 +78,18 @@
                 </li>
                 
                 <li class="nav-item">
-                    <a class="nav-link" href="#lrmds">LRMDS</a>
+                    <a class="nav-link d-flex align-items-center gap-2"
+                    href="https://lrmds.deped.gov.ph/create/" title="LRMDS">
+                        
+                        <img src="<?php echo WEB_ROOT; ?>assets/images/lrmdsLogo.png"
+                            alt="LRMDS Logo"
+                            width="30"
+                            height="auto">
+
+                        <span class="d-inline d-xl-none fw-semibold">
+                            LRMDS
+                        </span>
+                    </a>
                 </li>
             </ul>
         </div>
