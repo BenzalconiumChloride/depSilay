@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-xl sticky-top">
+<nav class="navbar navbar-expand-xl">
     <div class="container">
 
         <a class="navbar-brand" href="https://www.gov.ph/">
@@ -23,9 +23,9 @@
                     </a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="#structure">Organizational Structure</a></li>
-                        <li><a class="dropdown-item" href="#charter">Citizen's Charter</a></li>
-                        <li><a class="dropdown-item" href="#vision">Vision & Mission</a></li>
-                        <li><a class="dropdown-item" href="#history">History</a></li>
+                        <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>citizen-charter/">Citizen's Charter</a></li>
+                        <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>mission-vision/">Vision & Mission</a></li>
+                        <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>history/">History</a></li>
                         <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>school-locator-map/">School Locator</a></li>
                     </ul>
                 </li>
@@ -35,21 +35,21 @@
                         Issuances
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#announcements">Announcements</a></li>
-                        <li><a class="dropdown-item" href="#selection">Selection Line-up</a></li>
-                        <li><a class="dropdown-item" href="#ranklist">Ranklist</a></li>
-                        <li><a class="dropdown-item" href="#rqa">RQA</a></li>
-                        <li><a class="dropdown-item" href="#memoranda">Division Memoranda</a></li>
+                        <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>announcement/">Announcements</a></li>
+                        <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>calendar-of-activities/">Calendar Of Activities</a></li>
+                        <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>rqa/">RQA</a></li>
+                        <li><a class="dropdown-item" href="<?php echo WEB_ROOT; ?>memoranda/">Division Memoranda</a></li>
                     </ul>
                 </li>
-                
+
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
-                        Transparency Board
+                        SGOD
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#financial">Financial Reports</a></li>
-                        <li><a class="dropdown-item" href="#budget">Budget Documents</a></li>
+                        <li><a class="dropdown-item" href="#">Human Resource Training and Development(HRTD)</a></li>
+                        <li><a class="dropdown-item" href="#">Planning and Research</a></li>
+                        <li><a class="dropdown-item" href="#">DRRM</a></li>
                     </ul>
                 </li>
                 
@@ -67,14 +67,8 @@
                     </ul>
                 </li>
                 
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
-                        Online Services
-                    </a>
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#portal">Portal Access</a></li>
-                        <li><a class="dropdown-item" href="#forms">Forms Download</a></li>
-                    </ul>
+                <li class="nav-item">
+                    <a class="nav-link" href="<?php echo WEB_ROOT; ?>contactus/">Contact Us</a>
                 </li>
                 
                 <li class="nav-item">

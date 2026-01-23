@@ -116,7 +116,110 @@
         });
     });
 
-    // Card hover tilt effect - REMOVED
-    // Removed the 3D tilt effect for better performance
+   
+// parallax
+document.addEventListener('DOMContentLoaded', function() {
+    const featuresSection = document.getElementById('featuresSection');
+    const parallaxBg = document.getElementById('parallaxBg');
+    const parallaxShapes = document.querySelectorAll('.parallax-shape');
+    const carouselParallax = document.getElementById('carouselParallax');
+    const featuresContent = document.getElementById('featuresContent');
+    
+    let ticking = false;
+    
+    // Parallax effect on scroll
+    function updateParallax() {
+        if (!featuresSection) return;
+        
+        const rect = featuresSection.getBoundingClientRect();
+        const scrollPercent = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
+        
+        // Only apply parallax when section is in viewport
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+            // Background layer parallax
+            const bgOffset = (scrollPercent - 0.5) * 100;
+            parallaxBg.style.transform = `translateY(${bgOffset}px)`;
+            
+            // Individual shapes parallax with different speeds
+            parallaxShapes.forEach((shape, index) => {
+                const speed = parseFloat(shape.getAttribute('data-speed')) || 0.5;
+                const offset = (scrollPercent - 0.5) * 150 * speed;
+                const rotation = (scrollPercent - 0.5) * 20 * speed;
+                shape.style.transform = `translateY(${offset}px) rotate(${rotation}deg)`;
+            });
+            
+            // Carousel parallax - subtle movement
+            const carouselOffset = (scrollPercent - 0.5) * 30;
+            carouselParallax.style.transform = `translateY(${carouselOffset}px)`;
+            
+            // Content layer - opposite direction for depth
+            const contentOffset = (scrollPercent - 0.5) * -20;
+            featuresContent.style.transform = `translateY(${contentOffset}px)`;
+        }
+        
+        ticking = false;
+    }
+    
+    // Smooth scroll handler with requestAnimationFrame
+    function onScroll() {
+        if (!ticking) {
+            window.requestAnimationFrame(updateParallax);
+            ticking = true;
+        }
+    }
+    
+    // Add scroll event listener
+    window.addEventListener('scroll', onScroll, { passive: true });
+    
+    // Initial parallax update
+    updateParallax();
+    
+    // Mouse move parallax effect (optional - adds interactivity)
+    featuresSection.addEventListener('mousemove', function(e) {
+        const rect = featuresSection.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width;
+        const y = (e.clientY - rect.top) / rect.height;
+        
+        parallaxShapes.forEach((shape, index) => {
+            const moveX = (x - 0.5) * (20 + index * 10);
+            const moveY = (y - 0.5) * (20 + index * 10);
+            
+            shape.style.transition = 'transform 0.3s ease';
+            shape.style.transform = `translate(${moveX}px, ${moveY}px)`;
+        });
+    });
+    
+    // Reset on mouse leave
+    featuresSection.addEventListener('mouseleave', function() {
+        parallaxShapes.forEach(shape => {
+            shape.style.transition = 'transform 0.5s ease';
+            shape.style.transform = 'translate(0, 0)';
+        });
+    });
+    
+    // Intersection Observer for fade-in animation
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -100px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+    
+    // Observe the carousel for fade-in effect
+    if (carouselParallax) {
+        carouselParallax.style.opacity = '0';
+        carouselParallax.style.transform = 'translateY(50px)';
+        carouselParallax.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        observer.observe(carouselParallax);
+    }
+});
+
 </script>
 

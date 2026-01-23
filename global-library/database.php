@@ -48,6 +48,10 @@ $docRoot = '/DepEd/';
 $srvRoot  = str_replace('global-library/database.php', '', $thisFile);
 $webRoot  = '/DepEd/';
 
+if (!defined('DOCUMENT_ROOT')){
+    define('DOCUMENT_ROOT', $docRoot);
+}
+
 if (!defined('WEB_ROOT')) {
     define('WEB_ROOT', $webRoot);
 }

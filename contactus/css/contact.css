@@ -1,0 +1,161 @@
+.contact-us {
+    position: relative;
+    min-height: 600px;
+    color: #fff;
+    overflow: hidden;
+}
+
+.contact-us .img-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.contact-us .img-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contact-us .fields {
+    position: relative;
+    z-index: 2;
+    background: rgba(2, 2, 2, 0.75);
+    min-height: 600px;
+    padding: 60px 0;
+}
+
+.contact-us .icon-header {
+    margin-bottom: 20px;
+}
+
+.contact-us .icon-header i {
+    color: #dc3545;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+.contact-us h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.contact-us .lead {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.95;
+}
+
+.contact-us .form-control {
+    background: rgba(82, 78, 78, .7);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 15px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.contact-us .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.contact-us .form-control:focus {
+    background: rgba(82, 78, 78, .85);
+    color: #fff;
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25);
+}
+
+.contact-us textarea.form-control {
+    min-height: 180px;
+    resize: vertical;
+}
+
+.contact-us .btn-contact {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+    margin-top: 10px;
+}
+
+.contact-us .btn-contact:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(220, 53, 69, 0.6);
+    background: linear-gradient(135deg, #c82333 0%, #bd2130 100%);
+}
+
+.contact-us .btn-contact:active {
+    transform: translateY(-1px);
+}
+
+.contact-us .btn-contact i {
+    margin-right: 8px;
+}
+
+/* Map Section Styles */
+.map-section {
+    width: 100%;
+    height: 450px;
+    padding: 0;
+    margin: 0;
+}
+
+.map-section iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+@media (max-width: 767px) {
+    .contact-us {
+        min-height: 800px;
+    }
+    
+    .contact-us .fields {
+        min-height: 800px;
+        padding: 40px 0;
+    }
+    
+    .contact-us h2 {
+        font-size: 2rem;
+    }
+    
+    .contact-us .form-control {
+        padding: 12px 15px;
+    }
+    
+    .contact-us textarea.form-control {
+        min-height: 150px;
+    }
+    
+    .contact-us .btn-contact {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    .map-section {
+        height: 300px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .contact-us textarea.form-control {
+        min-height: 160px;
+    }
+    
+    .map-section {
+        height: 400px;
+    }
+}

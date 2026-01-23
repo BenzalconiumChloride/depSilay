@@ -27,7 +27,7 @@ $self = WEB_ROOT . 'index.php';
 
     <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/include/preload.php'); ?>
 
-    <div class="left-menu">
+    <div class="left-menu sticky-top">
         <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/include/header.php'); ?>
     </div>
 

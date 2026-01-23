@@ -25,8 +25,6 @@ $self = WEB_ROOT . 'index.php';
 <body class="bg-theme bg-theme1">
     <div class="wrapper">
 
-        <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/administrator-page/include/preload.php'); ?>
-    
         <div class="sidebar-wrapper" data-simplebar="true">
             <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/administrator-page/include/left-menu.php'); ?>
         </div>
@@ -35,33 +33,18 @@ $self = WEB_ROOT . 'index.php';
             <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/administrator-page/include/header.php'); ?>
         </header>
     
+        <div class="page-wrapper">
+            <?php require_once $content; ?>
+
+            <div class="overlay toggle-icon"></div>
         
-        <?php require_once $content; ?>
-        
-    
-        <div class="overlay toggle-icon"></div>
-        
-        
-        <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/administrator-page/include/footer.php'); ?>
+        </div>
 
     </div>
 
     <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/administrator-page/include/right-menu.php'); ?>
     
 
-
-    <script>
-        window.addEventListener('load', function() {
-            const loader = document.getElementById('global-loader');
-            if (loader) {
-                loader.classList.add('fade-out');
-                // Optional: remove from DOM after animation
-                setTimeout(() => {
-                    loader.style.display = 'none';
-                }, 300);
-            }
-        });
-    </script>
     <?php include($_SERVER["DOCUMENT_ROOT"] . '/' . $webRoot . '/administrator-page/include/global-js.php'); ?>
 
 </body>
